@@ -1,0 +1,721 @@
+number,problem,dt,method,error
+60,"constant force, quadratic noise, linear barriers",0.1,plain,0.45687
+60,"constant force, quadratic noise, linear barriers",0.1,moved barriers,-0.01419
+60,"constant force, quadratic noise, linear barriers",0.1,textbook bridge,0.01331
+60,"constant force, quadratic noise, linear barriers",0.1,first-passage,-0.00215
+60,"constant force, quadratic noise, linear barriers",0.05,plain,0.32239
+60,"constant force, quadratic noise, linear barriers",0.05,moved barriers,-0.00062
+60,"constant force, quadratic noise, linear barriers",0.05,textbook bridge,0.00846
+60,"constant force, quadratic noise, linear barriers",0.05,first-passage,-0.00110
+60,"constant force, quadratic noise, linear barriers",0.02,plain,0.20258
+60,"constant force, quadratic noise, linear barriers",0.02,moved barriers,-0.00083
+60,"constant force, quadratic noise, linear barriers",0.02,textbook bridge,0.00438
+60,"constant force, quadratic noise, linear barriers",0.02,first-passage,-0.00249
+61,"linear force, affine noise, linear barriers",0.1,plain,0.24892
+61,"linear force, affine noise, linear barriers",0.1,moved barriers,-0.10797
+61,"linear force, affine noise, linear barriers",0.1,textbook bridge,-0.07922
+61,"linear force, affine noise, linear barriers",0.1,first-passage,0.00857
+61,"linear force, affine noise, linear barriers",0.05,plain,0.19888
+61,"linear force, affine noise, linear barriers",0.05,moved barriers,-0.06001
+61,"linear force, affine noise, linear barriers",0.05,textbook bridge,-0.04895
+61,"linear force, affine noise, linear barriers",0.05,first-passage,0.00107
+61,"linear force, affine noise, linear barriers",0.02,plain,0.13472
+61,"linear force, affine noise, linear barriers",0.02,moved barriers,-0.02693
+61,"linear force, affine noise, linear barriers",0.02,textbook bridge,-0.02009
+61,"linear force, affine noise, linear barriers",0.02,first-passage,0.00173
+62,"cubic force, quadratic noise, linear barriers",0.1,plain,0.45795
+62,"cubic force, quadratic noise, linear barriers",0.1,moved barriers,0.00145
+62,"cubic force, quadratic noise, linear barriers",0.1,textbook bridge,0.02022
+62,"cubic force, quadratic noise, linear barriers",0.1,first-passage,-0.00226
+62,"cubic force, quadratic noise, linear barriers",0.05,plain,0.32629
+62,"cubic force, quadratic noise, linear barriers",0.05,moved barriers,0.00125
+62,"cubic force, quadratic noise, linear barriers",0.05,textbook bridge,0.01017
+62,"cubic force, quadratic noise, linear barriers",0.05,first-passage,-0.00469
+62,"cubic force, quadratic noise, linear barriers",0.02,plain,0.21254
+62,"cubic force, quadratic noise, linear barriers",0.02,moved barriers,0.00415
+62,"cubic force, quadratic noise, linear barriers",0.02,textbook bridge,0.00478
+62,"cubic force, quadratic noise, linear barriers",0.02,first-passage,-0.00224
+63,"periodic force, quadratic noise, linear barriers",0.1,plain,0.34944
+63,"periodic force, quadratic noise, linear barriers",0.1,moved barriers,0.03113
+63,"periodic force, quadratic noise, linear barriers",0.1,textbook bridge,0.00228
+63,"periodic force, quadratic noise, linear barriers",0.1,first-passage,-0.00837
+63,"periodic force, quadratic noise, linear barriers",0.05,plain,0.26689
+63,"periodic force, quadratic noise, linear barriers",0.05,moved barriers,0.02031
+63,"periodic force, quadratic noise, linear barriers",0.05,textbook bridge,0.00174
+63,"periodic force, quadratic noise, linear barriers",0.05,first-passage,-0.00130
+63,"periodic force, quadratic noise, linear barriers",0.02,plain,0.17865
+63,"periodic force, quadratic noise, linear barriers",0.02,moved barriers,0.00705
+63,"periodic force, quadratic noise, linear barriers",0.02,textbook bridge,0.00279
+63,"periodic force, quadratic noise, linear barriers",0.02,first-passage,0.00334
+64,"constant force, exponential noise, linear barriers",0.1,plain,0.39164
+64,"constant force, exponential noise, linear barriers",0.1,moved barriers,-0.02361
+64,"constant force, exponential noise, linear barriers",0.1,textbook bridge,-0.00035
+64,"constant force, exponential noise, linear barriers",0.1,first-passage,-0.00232
+64,"constant force, exponential noise, linear barriers",0.05,plain,0.28219
+64,"constant force, exponential noise, linear barriers",0.05,moved barriers,-0.01024
+64,"constant force, exponential noise, linear barriers",0.05,textbook bridge,-0.00272
+64,"constant force, exponential noise, linear barriers",0.05,first-passage,0.00002
+64,"constant force, exponential noise, linear barriers",0.02,plain,0.17957
+64,"constant force, exponential noise, linear barriers",0.02,moved barriers,-0.00478
+64,"constant force, exponential noise, linear barriers",0.02,textbook bridge,-0.00151
+64,"constant force, exponential noise, linear barriers",0.02,first-passage,-0.00183
+65,"linear force, constant noise, collapsing barriers",0.1,plain,0.51082
+65,"linear force, constant noise, collapsing barriers",0.1,moved barriers,-0.09366
+65,"linear force, constant noise, collapsing barriers",0.1,textbook bridge,-0.02441
+65,"linear force, constant noise, collapsing barriers",0.1,first-passage,-0.00115
+65,"linear force, constant noise, collapsing barriers",0.05,plain,0.37257
+65,"linear force, constant noise, collapsing barriers",0.05,moved barriers,-0.04779
+65,"linear force, constant noise, collapsing barriers",0.05,textbook bridge,-0.01532
+65,"linear force, constant noise, collapsing barriers",0.05,first-passage,0.00094
+65,"linear force, constant noise, collapsing barriers",0.02,plain,0.23691
+65,"linear force, constant noise, collapsing barriers",0.02,moved barriers,-0.01715
+65,"linear force, constant noise, collapsing barriers",0.02,textbook bridge,-0.00555
+65,"linear force, constant noise, collapsing barriers",0.02,first-passage,0.00038
+66,"cubic force, exponential noise, linear barriers",0.1,plain,0.29151
+66,"cubic force, exponential noise, linear barriers",0.1,moved barriers,-0.23551
+66,"cubic force, exponential noise, linear barriers",0.1,textbook bridge,-0.18476
+66,"cubic force, exponential noise, linear barriers",0.1,first-passage,0.03830
+66,"cubic force, exponential noise, linear barriers",0.05,plain,0.26070
+66,"cubic force, exponential noise, linear barriers",0.05,moved barriers,-0.13719
+66,"cubic force, exponential noise, linear barriers",0.05,textbook bridge,-0.11448
+66,"cubic force, exponential noise, linear barriers",0.05,first-passage,0.00482
+66,"cubic force, exponential noise, linear barriers",0.02,plain,0.19674
+66,"cubic force, exponential noise, linear barriers",0.02,moved barriers,-0.06025
+66,"cubic force, exponential noise, linear barriers",0.02,textbook bridge,-0.05651
+66,"cubic force, exponential noise, linear barriers",0.02,first-passage,-0.00214
+67,"periodic force, affine noise, linear barriers",0.1,plain,0.24367
+67,"periodic force, affine noise, linear barriers",0.1,moved barriers,-0.32745
+67,"periodic force, affine noise, linear barriers",0.1,textbook bridge,-0.26331
+67,"periodic force, affine noise, linear barriers",0.1,first-passage,0.01238
+67,"periodic force, affine noise, linear barriers",0.05,plain,0.24237
+67,"periodic force, affine noise, linear barriers",0.05,moved barriers,-0.18087
+67,"periodic force, affine noise, linear barriers",0.05,textbook bridge,-0.14838
+67,"periodic force, affine noise, linear barriers",0.05,first-passage,0.00598
+67,"periodic force, affine noise, linear barriers",0.02,plain,0.18983
+67,"periodic force, affine noise, linear barriers",0.02,moved barriers,-0.07801
+67,"periodic force, affine noise, linear barriers",0.02,textbook bridge,-0.06235
+67,"periodic force, affine noise, linear barriers",0.02,first-passage,0.00121
+68,"constant force, exponential noise, linear barrier",0.1,plain,0.33949
+68,"constant force, exponential noise, linear barrier",0.1,moved barriers,-0.03555
+68,"constant force, exponential noise, linear barrier",0.1,textbook bridge,-0.00500
+68,"constant force, exponential noise, linear barrier",0.1,first-passage,-0.00448
+68,"constant force, exponential noise, linear barrier",0.05,plain,0.24841
+68,"constant force, exponential noise, linear barrier",0.05,moved barriers,-0.01958
+68,"constant force, exponential noise, linear barrier",0.05,textbook bridge,-0.00126
+68,"constant force, exponential noise, linear barrier",0.05,first-passage,-0.00092
+68,"constant force, exponential noise, linear barrier",0.02,plain,0.15399
+68,"constant force, exponential noise, linear barrier",0.02,moved barriers,-0.01250
+68,"constant force, exponential noise, linear barrier",0.02,textbook bridge,0.00001
+68,"constant force, exponential noise, linear barrier",0.02,first-passage,-0.00152
+69,"linear force, constant noise, collapsing barrier",0.1,plain,0.18615
+69,"linear force, constant noise, collapsing barrier",0.1,moved barriers,-0.10203
+69,"linear force, constant noise, collapsing barrier",0.1,textbook bridge,-0.03715
+69,"linear force, constant noise, collapsing barrier",0.1,first-passage,0.00278
+69,"linear force, constant noise, collapsing barrier",0.05,plain,0.15146
+69,"linear force, constant noise, collapsing barrier",0.05,moved barriers,-0.05275
+69,"linear force, constant noise, collapsing barrier",0.05,textbook bridge,-0.02203
+69,"linear force, constant noise, collapsing barrier",0.05,first-passage,0.00001
+69,"linear force, constant noise, collapsing barrier",0.02,plain,0.10776
+69,"linear force, constant noise, collapsing barrier",0.02,moved barriers,-0.02198
+69,"linear force, constant noise, collapsing barrier",0.02,textbook bridge,-0.00720
+69,"linear force, constant noise, collapsing barrier",0.02,first-passage,0.00042
+70,"cubic force, exponential noise, fixed barrier",0.1,plain,0.17005
+70,"cubic force, exponential noise, fixed barrier",0.1,moved barriers,-0.03671
+70,"cubic force, exponential noise, fixed barrier",0.1,textbook bridge,-0.02580
+70,"cubic force, exponential noise, fixed barrier",0.1,first-passage,-0.00969
+70,"cubic force, exponential noise, fixed barrier",0.05,plain,0.13105
+70,"cubic force, exponential noise, fixed barrier",0.05,moved barriers,-0.01812
+70,"cubic force, exponential noise, fixed barrier",0.05,textbook bridge,-0.00885
+70,"cubic force, exponential noise, fixed barrier",0.05,first-passage,-0.00245
+70,"cubic force, exponential noise, fixed barrier",0.02,plain,0.08812
+70,"cubic force, exponential noise, fixed barrier",0.02,moved barriers,-0.00736
+70,"cubic force, exponential noise, fixed barrier",0.02,textbook bridge,-0.00546
+70,"cubic force, exponential noise, fixed barrier",0.02,first-passage,-0.00344
+71,"periodic force, constant noise, collapsing barrier",0.1,plain,0.26347
+71,"periodic force, constant noise, collapsing barrier",0.1,moved barriers,0.01545
+71,"periodic force, constant noise, collapsing barrier",0.1,textbook bridge,0.02109
+71,"periodic force, constant noise, collapsing barrier",0.1,first-passage,0.00026
+71,"periodic force, constant noise, collapsing barrier",0.05,plain,0.18112
+71,"periodic force, constant noise, collapsing barrier",0.05,moved barriers,0.01101
+71,"periodic force, constant noise, collapsing barrier",0.05,textbook bridge,0.00998
+71,"periodic force, constant noise, collapsing barrier",0.05,first-passage,-0.00146
+71,"periodic force, constant noise, collapsing barrier",0.02,plain,0.10782
+71,"periodic force, constant noise, collapsing barrier",0.02,moved barriers,-0.00015
+71,"periodic force, constant noise, collapsing barrier",0.02,textbook bridge,-0.00200
+71,"periodic force, constant noise, collapsing barrier",0.02,first-passage,0.00029
+72,"constant force, affine noise, collapsing barriers",0.1,plain,0.21409
+72,"constant force, affine noise, collapsing barriers",0.1,moved barriers,-0.05485
+72,"constant force, affine noise, collapsing barriers",0.1,textbook bridge,-0.00842
+72,"constant force, affine noise, collapsing barriers",0.1,first-passage,0.00029
+72,"constant force, affine noise, collapsing barriers",0.05,plain,0.16257
+72,"constant force, affine noise, collapsing barriers",0.05,moved barriers,-0.02756
+72,"constant force, affine noise, collapsing barriers",0.05,textbook bridge,-0.00619
+72,"constant force, affine noise, collapsing barriers",0.05,first-passage,-0.00034
+72,"constant force, affine noise, collapsing barriers",0.02,plain,0.10882
+72,"constant force, affine noise, collapsing barriers",0.02,moved barriers,-0.01232
+72,"constant force, affine noise, collapsing barriers",0.02,textbook bridge,-0.00016
+72,"constant force, affine noise, collapsing barriers",0.02,first-passage,0.00018
+73,"linear force, quadratic noise, fixed barriers",0.1,plain,0.31825
+73,"linear force, quadratic noise, fixed barriers",0.1,moved barriers,-0.11544
+73,"linear force, quadratic noise, fixed barriers",0.1,textbook bridge,-0.08492
+73,"linear force, quadratic noise, fixed barriers",0.1,first-passage,0.00190
+73,"linear force, quadratic noise, fixed barriers",0.05,plain,0.24835
+73,"linear force, quadratic noise, fixed barriers",0.05,moved barriers,-0.05937
+73,"linear force, quadratic noise, fixed barriers",0.05,textbook bridge,-0.04629
+73,"linear force, quadratic noise, fixed barriers",0.05,first-passage,0.00051
+73,"linear force, quadratic noise, fixed barriers",0.02,plain,0.17164
+73,"linear force, quadratic noise, fixed barriers",0.02,moved barriers,-0.02259
+73,"linear force, quadratic noise, fixed barriers",0.02,textbook bridge,-0.01917
+73,"linear force, quadratic noise, fixed barriers",0.02,first-passage,0.00074
+74,"cubic force, exponential noise, linear barriers",0.1,plain,0.18084
+74,"cubic force, exponential noise, linear barriers",0.1,moved barriers,0.03918
+74,"cubic force, exponential noise, linear barriers",0.1,textbook bridge,0.06661
+74,"cubic force, exponential noise, linear barriers",0.1,first-passage,0.00259
+74,"cubic force, exponential noise, linear barriers",0.05,plain,0.11875
+74,"cubic force, exponential noise, linear barriers",0.05,moved barriers,0.02223
+74,"cubic force, exponential noise, linear barriers",0.05,textbook bridge,0.03347
+74,"cubic force, exponential noise, linear barriers",0.05,first-passage,0.00092
+74,"cubic force, exponential noise, linear barriers",0.02,plain,0.07345
+74,"cubic force, exponential noise, linear barriers",0.02,moved barriers,0.00783
+74,"cubic force, exponential noise, linear barriers",0.02,textbook bridge,0.01292
+74,"cubic force, exponential noise, linear barriers",0.02,first-passage,-0.00015
+75,"periodic force, exponential noise, fixed barriers",0.1,plain,0.01173
+75,"periodic force, exponential noise, fixed barriers",0.1,moved barriers,-0.00770
+75,"periodic force, exponential noise, fixed barriers",0.1,textbook bridge,-0.00670
+75,"periodic force, exponential noise, fixed barriers",0.1,first-passage,0.00052
+75,"periodic force, exponential noise, fixed barriers",0.05,plain,0.00973
+75,"periodic force, exponential noise, fixed barriers",0.05,moved barriers,-0.00336
+75,"periodic force, exponential noise, fixed barriers",0.05,textbook bridge,-0.00311
+75,"periodic force, exponential noise, fixed barriers",0.05,first-passage,-0.00003
+75,"periodic force, exponential noise, fixed barriers",0.02,plain,0.00745
+75,"periodic force, exponential noise, fixed barriers",0.02,moved barriers,-0.00120
+75,"periodic force, exponential noise, fixed barriers",0.02,textbook bridge,-0.00008
+75,"periodic force, exponential noise, fixed barriers",0.02,first-passage,0.00006
+76,"constant force, constant noise, collapsing barriers",0.1,plain,0.22883
+76,"constant force, constant noise, collapsing barriers",0.1,moved barriers,-0.03918
+76,"constant force, constant noise, collapsing barriers",0.1,textbook bridge,0.00013
+76,"constant force, constant noise, collapsing barriers",0.1,first-passage,0.00237
+76,"constant force, constant noise, collapsing barriers",0.05,plain,0.16773
+76,"constant force, constant noise, collapsing barriers",0.05,moved barriers,-0.01908
+76,"constant force, constant noise, collapsing barriers",0.05,textbook bridge,-0.00162
+76,"constant force, constant noise, collapsing barriers",0.05,first-passage,-0.00040
+76,"constant force, constant noise, collapsing barriers",0.02,plain,0.10880
+76,"constant force, constant noise, collapsing barriers",0.02,moved barriers,-0.00792
+76,"constant force, constant noise, collapsing barriers",0.02,textbook bridge,-0.00043
+76,"constant force, constant noise, collapsing barriers",0.02,first-passage,0.00140
+77,"linear force, exponential noise, fixed barriers",0.1,plain,0.52046
+77,"linear force, exponential noise, fixed barriers",0.1,moved barriers,-0.07538
+77,"linear force, exponential noise, fixed barriers",0.1,textbook bridge,-0.04190
+77,"linear force, exponential noise, fixed barriers",0.1,first-passage,-0.00440
+77,"linear force, exponential noise, fixed barriers",0.05,plain,0.37933
+77,"linear force, exponential noise, fixed barriers",0.05,moved barriers,-0.04062
+77,"linear force, exponential noise, fixed barriers",0.05,textbook bridge,-0.02706
+77,"linear force, exponential noise, fixed barriers",0.05,first-passage,0.00231
+77,"linear force, exponential noise, fixed barriers",0.02,plain,0.24367
+77,"linear force, exponential noise, fixed barriers",0.02,moved barriers,-0.01797
+77,"linear force, exponential noise, fixed barriers",0.02,textbook bridge,-0.00627
+77,"linear force, exponential noise, fixed barriers",0.02,first-passage,0.00295
+78,"cubic force, in time noise, linear barriers",0.1,plain,0.57981
+78,"cubic force, in time noise, linear barriers",0.1,moved barriers,-0.02739
+78,"cubic force, in time noise, linear barriers",0.1,textbook bridge,0.01208
+78,"cubic force, in time noise, linear barriers",0.1,first-passage,0.02406
+78,"cubic force, in time noise, linear barriers",0.05,plain,0.41010
+78,"cubic force, in time noise, linear barriers",0.05,moved barriers,-0.02855
+78,"cubic force, in time noise, linear barriers",0.05,textbook bridge,-0.00867
+78,"cubic force, in time noise, linear barriers",0.05,first-passage,0.00526
+78,"cubic force, in time noise, linear barriers",0.02,plain,0.25714
+78,"cubic force, in time noise, linear barriers",0.02,moved barriers,-0.01189
+78,"cubic force, in time noise, linear barriers",0.02,textbook bridge,-0.00941
+78,"cubic force, in time noise, linear barriers",0.02,first-passage,0.00275
+79,"periodic force, affine noise, fixed barriers",0.1,plain,0.23020
+79,"periodic force, affine noise, fixed barriers",0.1,moved barriers,-0.06079
+79,"periodic force, affine noise, fixed barriers",0.1,textbook bridge,-0.05808
+79,"periodic force, affine noise, fixed barriers",0.1,first-passage,0.00027
+79,"periodic force, affine noise, fixed barriers",0.05,plain,0.17923
+79,"periodic force, affine noise, fixed barriers",0.05,moved barriers,-0.02700
+79,"periodic force, affine noise, fixed barriers",0.05,textbook bridge,-0.02503
+79,"periodic force, affine noise, fixed barriers",0.05,first-passage,-0.00123
+79,"periodic force, affine noise, fixed barriers",0.02,plain,0.12069
+79,"periodic force, affine noise, fixed barriers",0.02,moved barriers,-0.00817
+79,"periodic force, affine noise, fixed barriers",0.02,textbook bridge,-0.00856
+79,"periodic force, affine noise, fixed barriers",0.02,first-passage,0.00104
+80,"constant force, in time noise, collapsing barrier",0.1,plain,0.14733
+80,"constant force, in time noise, collapsing barrier",0.1,moved barriers,-0.01806
+80,"constant force, in time noise, collapsing barrier",0.1,textbook bridge,-0.00254
+80,"constant force, in time noise, collapsing barrier",0.1,first-passage,0.00088
+80,"constant force, in time noise, collapsing barrier",0.05,plain,0.10677
+80,"constant force, in time noise, collapsing barrier",0.05,moved barriers,-0.01176
+80,"constant force, in time noise, collapsing barrier",0.05,textbook bridge,-0.00152
+80,"constant force, in time noise, collapsing barrier",0.05,first-passage,0.00228
+80,"constant force, in time noise, collapsing barrier",0.02,plain,0.06825
+80,"constant force, in time noise, collapsing barrier",0.02,moved barriers,-0.00727
+80,"constant force, in time noise, collapsing barrier",0.02,textbook bridge,-0.00118
+80,"constant force, in time noise, collapsing barrier",0.02,first-passage,0.00116
+81,"linear force, exponential noise, linear barrier",0.1,plain,0.20673
+81,"linear force, exponential noise, linear barrier",0.1,moved barriers,-0.30919
+81,"linear force, exponential noise, linear barrier",0.1,textbook bridge,-0.25368
+81,"linear force, exponential noise, linear barrier",0.1,first-passage,nan
+81,"linear force, exponential noise, linear barrier",0.05,plain,0.20572
+81,"linear force, exponential noise, linear barrier",0.05,moved barriers,-0.16673
+81,"linear force, exponential noise, linear barrier",0.05,textbook bridge,-0.14366
+81,"linear force, exponential noise, linear barrier",0.05,first-passage,0.00181
+81,"linear force, exponential noise, linear barrier",0.02,plain,0.16516
+81,"linear force, exponential noise, linear barrier",0.02,moved barriers,-0.06871
+81,"linear force, exponential noise, linear barrier",0.02,textbook bridge,-0.06168
+81,"linear force, exponential noise, linear barrier",0.02,first-passage,0.00053
+82,"cubic force, in time noise, linear barrier",0.1,plain,0.12227
+82,"cubic force, in time noise, linear barrier",0.1,moved barriers,-0.00788
+82,"cubic force, in time noise, linear barrier",0.1,textbook bridge,-0.00557
+82,"cubic force, in time noise, linear barrier",0.1,first-passage,-0.00057
+82,"cubic force, in time noise, linear barrier",0.05,plain,0.08953
+82,"cubic force, in time noise, linear barrier",0.05,moved barriers,-0.00252
+82,"cubic force, in time noise, linear barrier",0.05,textbook bridge,0.00042
+82,"cubic force, in time noise, linear barrier",0.05,first-passage,-0.00055
+82,"cubic force, in time noise, linear barrier",0.02,plain,0.05935
+82,"cubic force, in time noise, linear barrier",0.02,moved barriers,-0.00072
+82,"cubic force, in time noise, linear barrier",0.02,textbook bridge,0.00149
+82,"cubic force, in time noise, linear barrier",0.02,first-passage,0.00176
+83,"periodic force, exponential noise, fixed barrier",0.1,plain,0.03163
+83,"periodic force, exponential noise, fixed barrier",0.1,moved barriers,-0.00106
+83,"periodic force, exponential noise, fixed barrier",0.1,textbook bridge,0.00615
+83,"periodic force, exponential noise, fixed barrier",0.1,first-passage,nan
+83,"periodic force, exponential noise, fixed barrier",0.05,plain,0.01183
+83,"periodic force, exponential noise, fixed barrier",0.05,moved barriers,-0.01269
+83,"periodic force, exponential noise, fixed barrier",0.05,textbook bridge,-0.00813
+83,"periodic force, exponential noise, fixed barrier",0.05,first-passage,nan
+83,"periodic force, exponential noise, fixed barrier",0.02,plain,-0.00685
+83,"periodic force, exponential noise, fixed barrier",0.02,moved barriers,-0.02069
+83,"periodic force, exponential noise, fixed barrier",0.02,textbook bridge,-0.01972
+83,"periodic force, exponential noise, fixed barrier",0.02,first-passage,nan
+84,"constant force, exponential noise, collapsing barriers",0.1,plain,0.19603
+84,"constant force, exponential noise, collapsing barriers",0.1,moved barriers,-0.02212
+84,"constant force, exponential noise, collapsing barriers",0.1,textbook bridge,0.00160
+84,"constant force, exponential noise, collapsing barriers",0.1,first-passage,-0.00125
+84,"constant force, exponential noise, collapsing barriers",0.05,plain,0.14221
+84,"constant force, exponential noise, collapsing barriers",0.05,moved barriers,-0.01048
+84,"constant force, exponential noise, collapsing barriers",0.05,textbook bridge,-0.00038
+84,"constant force, exponential noise, collapsing barriers",0.05,first-passage,-0.00304
+84,"constant force, exponential noise, collapsing barriers",0.02,plain,0.09076
+84,"constant force, exponential noise, collapsing barriers",0.02,moved barriers,-0.00492
+84,"constant force, exponential noise, collapsing barriers",0.02,textbook bridge,-0.00009
+84,"constant force, exponential noise, collapsing barriers",0.02,first-passage,-0.00018
+85,"linear force, in time noise, collapsing barriers",0.1,plain,0.47474
+85,"linear force, in time noise, collapsing barriers",0.1,moved barriers,-0.07216
+85,"linear force, in time noise, collapsing barriers",0.1,textbook bridge,-0.02449
+85,"linear force, in time noise, collapsing barriers",0.1,first-passage,-0.00186
+85,"linear force, in time noise, collapsing barriers",0.05,plain,0.34417
+85,"linear force, in time noise, collapsing barriers",0.05,moved barriers,-0.04007
+85,"linear force, in time noise, collapsing barriers",0.05,textbook bridge,-0.01837
+85,"linear force, in time noise, collapsing barriers",0.05,first-passage,-0.00204
+85,"linear force, in time noise, collapsing barriers",0.02,plain,0.22309
+85,"linear force, in time noise, collapsing barriers",0.02,moved barriers,-0.01694
+85,"linear force, in time noise, collapsing barriers",0.02,textbook bridge,-0.00753
+85,"linear force, in time noise, collapsing barriers",0.02,first-passage,-0.00137
+86,"cubic force, in time noise, fixed barriers",0.1,plain,0.33138
+86,"cubic force, in time noise, fixed barriers",0.1,moved barriers,-0.05650
+86,"cubic force, in time noise, fixed barriers",0.1,textbook bridge,-0.02820
+86,"cubic force, in time noise, fixed barriers",0.1,first-passage,0.00458
+86,"cubic force, in time noise, fixed barriers",0.05,plain,0.24505
+86,"cubic force, in time noise, fixed barriers",0.05,moved barriers,-0.03268
+86,"cubic force, in time noise, fixed barriers",0.05,textbook bridge,-0.02473
+86,"cubic force, in time noise, fixed barriers",0.05,first-passage,0.00030
+86,"cubic force, in time noise, fixed barriers",0.02,plain,0.16237
+86,"cubic force, in time noise, fixed barriers",0.02,moved barriers,-0.01509
+86,"cubic force, in time noise, fixed barriers",0.02,textbook bridge,-0.00876
+86,"cubic force, in time noise, fixed barriers",0.02,first-passage,-0.00306
+87,"periodic force, constant noise, collapsing barriers",0.1,plain,0.46936
+87,"periodic force, constant noise, collapsing barriers",0.1,moved barriers,0.01950
+87,"periodic force, constant noise, collapsing barriers",0.1,textbook bridge,0.07510
+87,"periodic force, constant noise, collapsing barriers",0.1,first-passage,0.00743
+87,"periodic force, constant noise, collapsing barriers",0.05,plain,0.31486
+87,"periodic force, constant noise, collapsing barriers",0.05,moved barriers,0.00547
+87,"periodic force, constant noise, collapsing barriers",0.05,textbook bridge,0.03833
+87,"periodic force, constant noise, collapsing barriers",0.05,first-passage,0.00285
+87,"periodic force, constant noise, collapsing barriers",0.02,plain,0.18680
+87,"periodic force, constant noise, collapsing barriers",0.02,moved barriers,-0.00179
+87,"periodic force, constant noise, collapsing barriers",0.02,textbook bridge,0.01607
+87,"periodic force, constant noise, collapsing barriers",0.02,first-passage,0.00035
+88,"constant force, in time noise, collapsing barriers",0.1,plain,0.48480
+88,"constant force, in time noise, collapsing barriers",0.1,moved barriers,-0.03079
+88,"constant force, in time noise, collapsing barriers",0.1,textbook bridge,0.02601
+88,"constant force, in time noise, collapsing barriers",0.1,first-passage,0.00015
+88,"constant force, in time noise, collapsing barriers",0.05,plain,0.33823
+88,"constant force, in time noise, collapsing barriers",0.05,moved barriers,-0.01728
+88,"constant force, in time noise, collapsing barriers",0.05,textbook bridge,0.01627
+88,"constant force, in time noise, collapsing barriers",0.05,first-passage,0.00062
+88,"constant force, in time noise, collapsing barriers",0.02,plain,0.20723
+88,"constant force, in time noise, collapsing barriers",0.02,moved barriers,-0.00762
+88,"constant force, in time noise, collapsing barriers",0.02,textbook bridge,0.00538
+88,"constant force, in time noise, collapsing barriers",0.02,first-passage,-0.00039
+89,"linear force, in time noise, collapsing barriers",0.1,plain,0.13758
+89,"linear force, in time noise, collapsing barriers",0.1,moved barriers,-0.05754
+89,"linear force, in time noise, collapsing barriers",0.1,textbook bridge,-0.03707
+89,"linear force, in time noise, collapsing barriers",0.1,first-passage,0.00332
+89,"linear force, in time noise, collapsing barriers",0.05,plain,0.10859
+89,"linear force, in time noise, collapsing barriers",0.05,moved barriers,-0.03081
+89,"linear force, in time noise, collapsing barriers",0.05,textbook bridge,-0.01915
+89,"linear force, in time noise, collapsing barriers",0.05,first-passage,0.00122
+89,"linear force, in time noise, collapsing barriers",0.02,plain,0.07374
+89,"linear force, in time noise, collapsing barriers",0.02,moved barriers,-0.01455
+89,"linear force, in time noise, collapsing barriers",0.02,textbook bridge,-0.00866
+89,"linear force, in time noise, collapsing barriers",0.02,first-passage,-0.00068
+90,"cubic force, in time noise, fixed barriers",0.1,plain,0.28768
+90,"cubic force, in time noise, fixed barriers",0.1,moved barriers,-0.03679
+90,"cubic force, in time noise, fixed barriers",0.1,textbook bridge,-0.02007
+90,"cubic force, in time noise, fixed barriers",0.1,first-passage,0.00035
+90,"cubic force, in time noise, fixed barriers",0.05,plain,0.20963
+90,"cubic force, in time noise, fixed barriers",0.05,moved barriers,-0.02275
+90,"cubic force, in time noise, fixed barriers",0.05,textbook bridge,-0.01434
+90,"cubic force, in time noise, fixed barriers",0.05,first-passage,0.00076
+90,"cubic force, in time noise, fixed barriers",0.02,plain,0.13296
+90,"cubic force, in time noise, fixed barriers",0.02,moved barriers,-0.01097
+90,"cubic force, in time noise, fixed barriers",0.02,textbook bridge,-0.00453
+90,"cubic force, in time noise, fixed barriers",0.02,first-passage,0.00006
+91,"periodic force, in time noise, collapsing barriers",0.1,plain,0.32063
+91,"periodic force, in time noise, collapsing barriers",0.1,moved barriers,-0.00224
+91,"periodic force, in time noise, collapsing barriers",0.1,textbook bridge,0.04268
+91,"periodic force, in time noise, collapsing barriers",0.1,first-passage,-0.00122
+91,"periodic force, in time noise, collapsing barriers",0.05,plain,0.22695
+91,"periodic force, in time noise, collapsing barriers",0.05,moved barriers,-0.00021
+91,"periodic force, in time noise, collapsing barriers",0.05,textbook bridge,0.02347
+91,"periodic force, in time noise, collapsing barriers",0.05,first-passage,-0.00004
+91,"periodic force, in time noise, collapsing barriers",0.02,plain,0.14443
+91,"periodic force, in time noise, collapsing barriers",0.02,moved barriers,-0.00060
+91,"periodic force, in time noise, collapsing barriers",0.02,textbook bridge,0.01221
+91,"periodic force, in time noise, collapsing barriers",0.02,first-passage,0.00130
+92,"constant force, constant noise, collapsing barrier",0.1,plain,0.11161
+92,"constant force, constant noise, collapsing barrier",0.1,moved barriers,-0.00174
+92,"constant force, constant noise, collapsing barrier",0.1,textbook bridge,-0.00108
+92,"constant force, constant noise, collapsing barrier",0.1,first-passage,0.00040
+92,"constant force, constant noise, collapsing barrier",0.05,plain,0.08168
+92,"constant force, constant noise, collapsing barrier",0.05,moved barriers,0.00002
+92,"constant force, constant noise, collapsing barrier",0.05,textbook bridge,0.00037
+92,"constant force, constant noise, collapsing barrier",0.05,first-passage,-0.00342
+92,"constant force, constant noise, collapsing barrier",0.02,plain,0.05348
+92,"constant force, constant noise, collapsing barrier",0.02,moved barriers,-0.00097
+92,"constant force, constant noise, collapsing barrier",0.02,textbook bridge,0.00053
+92,"constant force, constant noise, collapsing barrier",0.02,first-passage,-0.00304
+93,"linear force, in time noise, linear barrier",0.1,plain,0.14643
+93,"linear force, in time noise, linear barrier",0.1,moved barriers,-0.08804
+93,"linear force, in time noise, linear barrier",0.1,textbook bridge,-0.05692
+93,"linear force, in time noise, linear barrier",0.1,first-passage,0.00139
+93,"linear force, in time noise, linear barrier",0.05,plain,0.12164
+93,"linear force, in time noise, linear barrier",0.05,moved barriers,-0.04598
+93,"linear force, in time noise, linear barrier",0.05,textbook bridge,-0.03216
+93,"linear force, in time noise, linear barrier",0.05,first-passage,0.00049
+93,"linear force, in time noise, linear barrier",0.02,plain,0.08536
+93,"linear force, in time noise, linear barrier",0.02,moved barriers,-0.01989
+93,"linear force, in time noise, linear barrier",0.02,textbook bridge,-0.01117
+93,"linear force, in time noise, linear barrier",0.02,first-passage,0.00055
+94,"cubic force, exponential noise, collapsing barrier",0.1,plain,0.02614
+94,"cubic force, exponential noise, collapsing barrier",0.1,moved barriers,-0.00978
+94,"cubic force, exponential noise, collapsing barrier",0.1,textbook bridge,-0.00548
+94,"cubic force, exponential noise, collapsing barrier",0.1,first-passage,0.00072
+94,"cubic force, exponential noise, collapsing barrier",0.05,plain,0.01857
+94,"cubic force, exponential noise, collapsing barrier",0.05,moved barriers,-0.00663
+94,"cubic force, exponential noise, collapsing barrier",0.05,textbook bridge,-0.00205
+94,"cubic force, exponential noise, collapsing barrier",0.05,first-passage,0.00320
+94,"cubic force, exponential noise, collapsing barrier",0.02,plain,0.01415
+94,"cubic force, exponential noise, collapsing barrier",0.02,moved barriers,-0.00201
+94,"cubic force, exponential noise, collapsing barrier",0.02,textbook bridge,-0.00445
+94,"cubic force, exponential noise, collapsing barrier",0.02,first-passage,-0.00055
+95,"periodic force, exponential noise, collapsing barrier",0.1,plain,0.22564
+95,"periodic force, exponential noise, collapsing barrier",0.1,moved barriers,0.02250
+95,"periodic force, exponential noise, collapsing barrier",0.1,textbook bridge,0.04170
+95,"periodic force, exponential noise, collapsing barrier",0.1,first-passage,nan
+95,"periodic force, exponential noise, collapsing barrier",0.05,plain,0.15112
+95,"periodic force, exponential noise, collapsing barrier",0.05,moved barriers,0.02059
+95,"periodic force, exponential noise, collapsing barrier",0.05,textbook bridge,0.02373
+95,"periodic force, exponential noise, collapsing barrier",0.05,first-passage,nan
+95,"periodic force, exponential noise, collapsing barrier",0.02,plain,0.08825
+95,"periodic force, exponential noise, collapsing barrier",0.02,moved barriers,0.00723
+95,"periodic force, exponential noise, collapsing barrier",0.02,textbook bridge,0.01002
+95,"periodic force, exponential noise, collapsing barrier",0.02,first-passage,nan
+96,"constant force, constant noise, linear barriers",0.1,plain,0.17224
+96,"constant force, constant noise, linear barriers",0.1,moved barriers,-0.01611
+96,"constant force, constant noise, linear barriers",0.1,textbook bridge,0.00202
+96,"constant force, constant noise, linear barriers",0.1,first-passage,0.00147
+96,"constant force, constant noise, linear barriers",0.05,plain,0.12412
+96,"constant force, constant noise, linear barriers",0.05,moved barriers,-0.00766
+96,"constant force, constant noise, linear barriers",0.05,textbook bridge,0.00240
+96,"constant force, constant noise, linear barriers",0.05,first-passage,-0.00050
+96,"constant force, constant noise, linear barriers",0.02,plain,0.07924
+96,"constant force, constant noise, linear barriers",0.02,moved barriers,-0.00061
+96,"constant force, constant noise, linear barriers",0.02,textbook bridge,-0.00046
+96,"constant force, constant noise, linear barriers",0.02,first-passage,-0.00080
+97,"linear force, constant noise, linear barriers",0.1,plain,0.44059
+97,"linear force, constant noise, linear barriers",0.1,moved barriers,-0.05243
+97,"linear force, constant noise, linear barriers",0.1,textbook bridge,-0.02741
+97,"linear force, constant noise, linear barriers",0.1,first-passage,-0.00091
+97,"linear force, constant noise, linear barriers",0.05,plain,0.31422
+97,"linear force, constant noise, linear barriers",0.05,moved barriers,-0.03239
+97,"linear force, constant noise, linear barriers",0.05,textbook bridge,-0.01429
+97,"linear force, constant noise, linear barriers",0.05,first-passage,0.00105
+97,"linear force, constant noise, linear barriers",0.02,plain,0.19985
+97,"linear force, constant noise, linear barriers",0.02,moved barriers,-0.00940
+97,"linear force, constant noise, linear barriers",0.02,textbook bridge,-0.00532
+97,"linear force, constant noise, linear barriers",0.02,first-passage,0.00230
+98,"cubic force, exponential noise, fixed barriers",0.1,plain,0.32783
+98,"cubic force, exponential noise, fixed barriers",0.1,moved barriers,0.02716
+98,"cubic force, exponential noise, fixed barriers",0.1,textbook bridge,0.05708
+98,"cubic force, exponential noise, fixed barriers",0.1,first-passage,0.00115
+98,"cubic force, exponential noise, fixed barriers",0.05,plain,0.22231
+98,"cubic force, exponential noise, fixed barriers",0.05,moved barriers,0.01321
+98,"cubic force, exponential noise, fixed barriers",0.05,textbook bridge,0.03081
+98,"cubic force, exponential noise, fixed barriers",0.05,first-passage,0.00094
+98,"cubic force, exponential noise, fixed barriers",0.02,plain,0.13521
+98,"cubic force, exponential noise, fixed barriers",0.02,moved barriers,0.00640
+98,"cubic force, exponential noise, fixed barriers",0.02,textbook bridge,0.00901
+98,"cubic force, exponential noise, fixed barriers",0.02,first-passage,0.00064
+99,"periodic force, constant noise, fixed barriers",0.1,plain,0.54425
+99,"periodic force, constant noise, fixed barriers",0.1,moved barriers,-0.09611
+99,"periodic force, constant noise, fixed barriers",0.1,textbook bridge,-0.04465
+99,"periodic force, constant noise, fixed barriers",0.1,first-passage,0.00092
+99,"periodic force, constant noise, fixed barriers",0.05,plain,0.39588
+99,"periodic force, constant noise, fixed barriers",0.05,moved barriers,-0.05265
+99,"periodic force, constant noise, fixed barriers",0.05,textbook bridge,-0.02475
+99,"periodic force, constant noise, fixed barriers",0.05,first-passage,-0.00192
+99,"periodic force, constant noise, fixed barriers",0.02,plain,0.25529
+99,"periodic force, constant noise, fixed barriers",0.02,moved barriers,-0.02291
+99,"periodic force, constant noise, fixed barriers",0.02,textbook bridge,-0.01093
+99,"periodic force, constant noise, fixed barriers",0.02,first-passage,0.00191
+100,"constant force, constant noise, fixed barriers",0.1,plain,0.13812
+100,"constant force, constant noise, fixed barriers",0.1,moved barriers,-0.01583
+100,"constant force, constant noise, fixed barriers",0.1,textbook bridge,0.00146
+100,"constant force, constant noise, fixed barriers",0.1,first-passage,0.00168
+100,"constant force, constant noise, fixed barriers",0.05,plain,0.10215
+100,"constant force, constant noise, fixed barriers",0.05,moved barriers,-0.00686
+100,"constant force, constant noise, fixed barriers",0.05,textbook bridge,-0.00201
+100,"constant force, constant noise, fixed barriers",0.05,first-passage,0.00151
+100,"constant force, constant noise, fixed barriers",0.02,plain,0.06559
+100,"constant force, constant noise, fixed barriers",0.02,moved barriers,-0.00331
+100,"constant force, constant noise, fixed barriers",0.02,textbook bridge,0.00112
+100,"constant force, constant noise, fixed barriers",0.02,first-passage,-0.00099
+101,"linear force, quadratic noise, collapsing barriers",0.1,plain,0.31135
+101,"linear force, quadratic noise, collapsing barriers",0.1,moved barriers,-0.09222
+101,"linear force, quadratic noise, collapsing barriers",0.1,textbook bridge,-0.06619
+101,"linear force, quadratic noise, collapsing barriers",0.1,first-passage,0.00326
+101,"linear force, quadratic noise, collapsing barriers",0.05,plain,0.24261
+101,"linear force, quadratic noise, collapsing barriers",0.05,moved barriers,-0.04572
+101,"linear force, quadratic noise, collapsing barriers",0.05,textbook bridge,-0.03602
+101,"linear force, quadratic noise, collapsing barriers",0.05,first-passage,0.00093
+101,"linear force, quadratic noise, collapsing barriers",0.02,plain,0.16628
+101,"linear force, quadratic noise, collapsing barriers",0.02,moved barriers,-0.01751
+101,"linear force, quadratic noise, collapsing barriers",0.02,textbook bridge,-0.01632
+101,"linear force, quadratic noise, collapsing barriers",0.02,first-passage,0.00016
+102,"cubic force, exponential noise, collapsing barriers",0.1,plain,0.23460
+102,"cubic force, exponential noise, collapsing barriers",0.1,moved barriers,0.02640
+102,"cubic force, exponential noise, collapsing barriers",0.1,textbook bridge,0.06421
+102,"cubic force, exponential noise, collapsing barriers",0.1,first-passage,0.00380
+102,"cubic force, exponential noise, collapsing barriers",0.05,plain,0.15734
+102,"cubic force, exponential noise, collapsing barriers",0.05,moved barriers,0.01217
+102,"cubic force, exponential noise, collapsing barriers",0.05,textbook bridge,0.03387
+102,"cubic force, exponential noise, collapsing barriers",0.05,first-passage,0.00151
+102,"cubic force, exponential noise, collapsing barriers",0.02,plain,0.09322
+102,"cubic force, exponential noise, collapsing barriers",0.02,moved barriers,0.00585
+102,"cubic force, exponential noise, collapsing barriers",0.02,textbook bridge,0.01340
+102,"cubic force, exponential noise, collapsing barriers",0.02,first-passage,-0.00112
+103,"periodic force, exponential noise, collapsing barriers",0.1,plain,0.33081
+103,"periodic force, exponential noise, collapsing barriers",0.1,moved barriers,0.00919
+103,"periodic force, exponential noise, collapsing barriers",0.1,textbook bridge,0.07470
+103,"periodic force, exponential noise, collapsing barriers",0.1,first-passage,0.00694
+103,"periodic force, exponential noise, collapsing barriers",0.05,plain,0.22597
+103,"periodic force, exponential noise, collapsing barriers",0.05,moved barriers,0.00696
+103,"periodic force, exponential noise, collapsing barriers",0.05,textbook bridge,0.03863
+103,"periodic force, exponential noise, collapsing barriers",0.05,first-passage,0.00314
+103,"periodic force, exponential noise, collapsing barriers",0.02,plain,0.13775
+103,"periodic force, exponential noise, collapsing barriers",0.02,moved barriers,0.00277
+103,"periodic force, exponential noise, collapsing barriers",0.02,textbook bridge,0.01579
+103,"periodic force, exponential noise, collapsing barriers",0.02,first-passage,0.00014
+104,"constant force, constant noise, collapsing barrier",0.1,plain,0.06195
+104,"constant force, constant noise, collapsing barrier",0.1,moved barriers,-0.00165
+104,"constant force, constant noise, collapsing barrier",0.1,textbook bridge,0.00153
+104,"constant force, constant noise, collapsing barrier",0.1,first-passage,0.00015
+104,"constant force, constant noise, collapsing barrier",0.05,plain,0.04676
+104,"constant force, constant noise, collapsing barrier",0.05,moved barriers,-0.00082
+104,"constant force, constant noise, collapsing barrier",0.05,textbook bridge,-0.00164
+104,"constant force, constant noise, collapsing barrier",0.05,first-passage,0.00130
+104,"constant force, constant noise, collapsing barrier",0.02,plain,0.03197
+104,"constant force, constant noise, collapsing barrier",0.02,moved barriers,0.00025
+104,"constant force, constant noise, collapsing barrier",0.02,textbook bridge,-0.00034
+104,"constant force, constant noise, collapsing barrier",0.02,first-passage,0.00078
+105,"linear force, constant noise, collapsing barrier",0.1,plain,0.13915
+105,"linear force, constant noise, collapsing barrier",0.1,moved barriers,-0.08964
+105,"linear force, constant noise, collapsing barrier",0.1,textbook bridge,-0.07747
+105,"linear force, constant noise, collapsing barrier",0.1,first-passage,0.00229
+105,"linear force, constant noise, collapsing barrier",0.05,plain,0.11701
+105,"linear force, constant noise, collapsing barrier",0.05,moved barriers,-0.04564
+105,"linear force, constant noise, collapsing barrier",0.05,textbook bridge,-0.04015
+105,"linear force, constant noise, collapsing barrier",0.05,first-passage,0.00040
+105,"linear force, constant noise, collapsing barrier",0.02,plain,0.08789
+105,"linear force, constant noise, collapsing barrier",0.02,moved barriers,-0.01745
+105,"linear force, constant noise, collapsing barrier",0.02,textbook bridge,-0.01759
+105,"linear force, constant noise, collapsing barrier",0.02,first-passage,-0.00022
+106,"cubic force, in time noise, fixed barrier",0.1,plain,0.01046
+106,"cubic force, in time noise, fixed barrier",0.1,moved barriers,-0.01082
+106,"cubic force, in time noise, fixed barrier",0.1,textbook bridge,-0.00693
+106,"cubic force, in time noise, fixed barrier",0.1,first-passage,0.00179
+106,"cubic force, in time noise, fixed barrier",0.05,plain,0.00980
+106,"cubic force, in time noise, fixed barrier",0.05,moved barriers,-0.00294
+106,"cubic force, in time noise, fixed barrier",0.05,textbook bridge,-0.00041
+106,"cubic force, in time noise, fixed barrier",0.05,first-passage,0.00326
+106,"cubic force, in time noise, fixed barrier",0.02,plain,0.00657
+106,"cubic force, in time noise, fixed barrier",0.02,moved barriers,-0.00125
+106,"cubic force, in time noise, fixed barrier",0.02,textbook bridge,-0.00420
+106,"cubic force, in time noise, fixed barrier",0.02,first-passage,0.00132
+107,"periodic force, constant noise, fixed barrier",0.1,plain,0.15459
+107,"periodic force, constant noise, fixed barrier",0.1,moved barriers,0.01082
+107,"periodic force, constant noise, fixed barrier",0.1,textbook bridge,0.01254
+107,"periodic force, constant noise, fixed barrier",0.1,first-passage,0.00137
+107,"periodic force, constant noise, fixed barrier",0.05,plain,0.10842
+107,"periodic force, constant noise, fixed barrier",0.05,moved barriers,0.00626
+107,"periodic force, constant noise, fixed barrier",0.05,textbook bridge,0.00678
+107,"periodic force, constant noise, fixed barrier",0.05,first-passage,0.00096
+107,"periodic force, constant noise, fixed barrier",0.02,plain,0.06828
+107,"periodic force, constant noise, fixed barrier",0.02,moved barriers,0.00063
+107,"periodic force, constant noise, fixed barrier",0.02,textbook bridge,0.00305
+107,"periodic force, constant noise, fixed barrier",0.02,first-passage,0.00197
+108,"constant force, constant noise, fixed barriers",0.1,plain,0.18458
+108,"constant force, constant noise, fixed barriers",0.1,moved barriers,-0.01613
+108,"constant force, constant noise, fixed barriers",0.1,textbook bridge,-0.00256
+108,"constant force, constant noise, fixed barriers",0.1,first-passage,0.00189
+108,"constant force, constant noise, fixed barriers",0.05,plain,0.13322
+108,"constant force, constant noise, fixed barriers",0.05,moved barriers,-0.00952
+108,"constant force, constant noise, fixed barriers",0.05,textbook bridge,-0.00135
+108,"constant force, constant noise, fixed barriers",0.05,first-passage,0.00105
+108,"constant force, constant noise, fixed barriers",0.02,plain,0.08891
+108,"constant force, constant noise, fixed barriers",0.02,moved barriers,-0.00210
+108,"constant force, constant noise, fixed barriers",0.02,textbook bridge,0.00178
+108,"constant force, constant noise, fixed barriers",0.02,first-passage,-0.00005
+109,"linear force, in time noise, linear barriers",0.1,plain,0.28851
+109,"linear force, in time noise, linear barriers",0.1,moved barriers,-0.10143
+109,"linear force, in time noise, linear barriers",0.1,textbook bridge,-0.07562
+109,"linear force, in time noise, linear barriers",0.1,first-passage,0.00264
+109,"linear force, in time noise, linear barriers",0.05,plain,0.21701
+109,"linear force, in time noise, linear barriers",0.05,moved barriers,-0.05689
+109,"linear force, in time noise, linear barriers",0.05,textbook bridge,-0.04475
+109,"linear force, in time noise, linear barriers",0.05,first-passage,0.00141
+109,"linear force, in time noise, linear barriers",0.02,plain,0.14525
+109,"linear force, in time noise, linear barriers",0.02,moved barriers,-0.02382
+109,"linear force, in time noise, linear barriers",0.02,textbook bridge,-0.01918
+109,"linear force, in time noise, linear barriers",0.02,first-passage,-0.00107
+110,"cubic force, quadratic noise, collapsing barriers",0.1,plain,0.27755
+110,"cubic force, quadratic noise, collapsing barriers",0.1,moved barriers,-0.05975
+110,"cubic force, quadratic noise, collapsing barriers",0.1,textbook bridge,-0.02511
+110,"cubic force, quadratic noise, collapsing barriers",0.1,first-passage,0.00136
+110,"cubic force, quadratic noise, collapsing barriers",0.05,plain,0.20915
+110,"cubic force, quadratic noise, collapsing barriers",0.05,moved barriers,-0.03387
+110,"cubic force, quadratic noise, collapsing barriers",0.05,textbook bridge,-0.01562
+110,"cubic force, quadratic noise, collapsing barriers",0.05,first-passage,0.00024
+110,"cubic force, quadratic noise, collapsing barriers",0.02,plain,0.14139
+110,"cubic force, quadratic noise, collapsing barriers",0.02,moved barriers,-0.01545
+110,"cubic force, quadratic noise, collapsing barriers",0.02,textbook bridge,-0.00752
+110,"cubic force, quadratic noise, collapsing barriers",0.02,first-passage,0.00139
+111,"periodic force, constant noise, collapsing barriers",0.1,plain,0.12173
+111,"periodic force, constant noise, collapsing barriers",0.1,moved barriers,-0.02344
+111,"periodic force, constant noise, collapsing barriers",0.1,textbook bridge,-0.00795
+111,"periodic force, constant noise, collapsing barriers",0.1,first-passage,0.00194
+111,"periodic force, constant noise, collapsing barriers",0.05,plain,0.09032
+111,"periodic force, constant noise, collapsing barriers",0.05,moved barriers,-0.01267
+111,"periodic force, constant noise, collapsing barriers",0.05,textbook bridge,-0.00438
+111,"periodic force, constant noise, collapsing barriers",0.05,first-passage,0.00146
+111,"periodic force, constant noise, collapsing barriers",0.02,plain,0.05631
+111,"periodic force, constant noise, collapsing barriers",0.02,moved barriers,-0.00564
+111,"periodic force, constant noise, collapsing barriers",0.02,textbook bridge,-0.00264
+111,"periodic force, constant noise, collapsing barriers",0.02,first-passage,0.00176
+112,"constant force, in time noise, collapsing barriers",0.1,plain,0.36712
+112,"constant force, in time noise, collapsing barriers",0.1,moved barriers,-0.02910
+112,"constant force, in time noise, collapsing barriers",0.1,textbook bridge,0.01077
+112,"constant force, in time noise, collapsing barriers",0.1,first-passage,-0.00399
+112,"constant force, in time noise, collapsing barriers",0.05,plain,0.26049
+112,"constant force, in time noise, collapsing barriers",0.05,moved barriers,-0.01631
+112,"constant force, in time noise, collapsing barriers",0.05,textbook bridge,0.00547
+112,"constant force, in time noise, collapsing barriers",0.05,first-passage,-0.00284
+112,"constant force, in time noise, collapsing barriers",0.02,plain,0.16446
+112,"constant force, in time noise, collapsing barriers",0.02,moved barriers,-0.00532
+112,"constant force, in time noise, collapsing barriers",0.02,textbook bridge,0.00281
+112,"constant force, in time noise, collapsing barriers",0.02,first-passage,-0.00024
+113,"linear force, in time noise, linear barriers",0.1,plain,0.97723
+113,"linear force, in time noise, linear barriers",0.1,moved barriers,-0.19450
+113,"linear force, in time noise, linear barriers",0.1,textbook bridge,-0.15651
+113,"linear force, in time noise, linear barriers",0.1,first-passage,0.00741
+113,"linear force, in time noise, linear barriers",0.05,plain,0.72254
+113,"linear force, in time noise, linear barriers",0.05,moved barriers,-0.11728
+113,"linear force, in time noise, linear barriers",0.05,textbook bridge,-0.09499
+113,"linear force, in time noise, linear barriers",0.05,first-passage,0.00186
+113,"linear force, in time noise, linear barriers",0.02,plain,0.46540
+113,"linear force, in time noise, linear barriers",0.02,moved barriers,-0.04784
+113,"linear force, in time noise, linear barriers",0.02,textbook bridge,-0.04767
+113,"linear force, in time noise, linear barriers",0.02,first-passage,0.00798
+114,"cubic force, quadratic noise, fixed barriers",0.1,plain,0.36919
+114,"cubic force, quadratic noise, fixed barriers",0.1,moved barriers,0.01882
+114,"cubic force, quadratic noise, fixed barriers",0.1,textbook bridge,0.03641
+114,"cubic force, quadratic noise, fixed barriers",0.1,first-passage,0.00261
+114,"cubic force, quadratic noise, fixed barriers",0.05,plain,0.26219
+114,"cubic force, quadratic noise, fixed barriers",0.05,moved barriers,0.01059
+114,"cubic force, quadratic noise, fixed barriers",0.05,textbook bridge,0.01724
+114,"cubic force, quadratic noise, fixed barriers",0.05,first-passage,-0.00004
+114,"cubic force, quadratic noise, fixed barriers",0.02,plain,0.17045
+114,"cubic force, quadratic noise, fixed barriers",0.02,moved barriers,0.00743
+114,"cubic force, quadratic noise, fixed barriers",0.02,textbook bridge,0.00557
+114,"cubic force, quadratic noise, fixed barriers",0.02,first-passage,0.00076
+115,"periodic force, constant noise, collapsing barriers",0.1,plain,0.31280
+115,"periodic force, constant noise, collapsing barriers",0.1,moved barriers,-0.05500
+115,"periodic force, constant noise, collapsing barriers",0.1,textbook bridge,-0.02036
+115,"periodic force, constant noise, collapsing barriers",0.1,first-passage,0.00416
+115,"periodic force, constant noise, collapsing barriers",0.05,plain,0.22732
+115,"periodic force, constant noise, collapsing barriers",0.05,moved barriers,-0.02811
+115,"periodic force, constant noise, collapsing barriers",0.05,textbook bridge,-0.00878
+115,"periodic force, constant noise, collapsing barriers",0.05,first-passage,-0.00010
+115,"periodic force, constant noise, collapsing barriers",0.02,plain,0.15050
+115,"periodic force, constant noise, collapsing barriers",0.02,moved barriers,-0.01109
+115,"periodic force, constant noise, collapsing barriers",0.02,textbook bridge,-0.00532
+115,"periodic force, constant noise, collapsing barriers",0.02,first-passage,0.00151
+116,"constant force, constant noise, collapsing barrier",0.1,plain,0.27571
+116,"constant force, constant noise, collapsing barrier",0.1,moved barriers,-0.01325
+116,"constant force, constant noise, collapsing barrier",0.1,textbook bridge,-0.00175
+116,"constant force, constant noise, collapsing barrier",0.1,first-passage,-0.00352
+116,"constant force, constant noise, collapsing barrier",0.05,plain,0.19831
+116,"constant force, constant noise, collapsing barrier",0.05,moved barriers,-0.00524
+116,"constant force, constant noise, collapsing barrier",0.05,textbook bridge,0.00128
+116,"constant force, constant noise, collapsing barrier",0.05,first-passage,-0.00124
+116,"constant force, constant noise, collapsing barrier",0.02,plain,0.12782
+116,"constant force, constant noise, collapsing barrier",0.02,moved barriers,-0.00122
+116,"constant force, constant noise, collapsing barrier",0.02,textbook bridge,0.00398
+116,"constant force, constant noise, collapsing barrier",0.02,first-passage,0.00187
+117,"linear force, exponential noise, linear barrier",0.1,plain,0.12626
+117,"linear force, exponential noise, linear barrier",0.1,moved barriers,-0.01688
+117,"linear force, exponential noise, linear barrier",0.1,textbook bridge,-0.01354
+117,"linear force, exponential noise, linear barrier",0.1,first-passage,0.00099
+117,"linear force, exponential noise, linear barrier",0.05,plain,0.09816
+117,"linear force, exponential noise, linear barrier",0.05,moved barriers,-0.00912
+117,"linear force, exponential noise, linear barrier",0.05,textbook bridge,-0.00997
+117,"linear force, exponential noise, linear barrier",0.05,first-passage,-0.00027
+117,"linear force, exponential noise, linear barrier",0.02,plain,0.06589
+117,"linear force, exponential noise, linear barrier",0.02,moved barriers,-0.00381
+117,"linear force, exponential noise, linear barrier",0.02,textbook bridge,-0.00335
+117,"linear force, exponential noise, linear barrier",0.02,first-passage,0.00031
+118,"cubic force, constant noise, linear barrier",0.1,plain,0.09788
+118,"cubic force, constant noise, linear barrier",0.1,moved barriers,-0.02965
+118,"cubic force, constant noise, linear barrier",0.1,textbook bridge,-0.02191
+118,"cubic force, constant noise, linear barrier",0.1,first-passage,0.00316
+118,"cubic force, constant noise, linear barrier",0.05,plain,0.07866
+118,"cubic force, constant noise, linear barrier",0.05,moved barriers,-0.01570
+118,"cubic force, constant noise, linear barrier",0.05,textbook bridge,-0.01244
+118,"cubic force, constant noise, linear barrier",0.05,first-passage,0.00267
+118,"cubic force, constant noise, linear barrier",0.02,plain,0.05064
+118,"cubic force, constant noise, linear barrier",0.02,moved barriers,-0.00831
+118,"cubic force, constant noise, linear barrier",0.02,textbook bridge,-0.00398
+118,"cubic force, constant noise, linear barrier",0.02,first-passage,0.00191
+119,"periodic force, constant noise, linear barrier",0.1,plain,0.12885
+119,"periodic force, constant noise, linear barrier",0.1,moved barriers,0.09921
+119,"periodic force, constant noise, linear barrier",0.1,textbook bridge,0.09821
+119,"periodic force, constant noise, linear barrier",0.1,first-passage,0.01778
+119,"periodic force, constant noise, linear barrier",0.05,plain,0.07817
+119,"periodic force, constant noise, linear barrier",0.05,moved barriers,0.05608
+119,"periodic force, constant noise, linear barrier",0.05,textbook bridge,0.05604
+119,"periodic force, constant noise, linear barrier",0.05,first-passage,0.00454
+119,"periodic force, constant noise, linear barrier",0.02,plain,0.04106
+119,"periodic force, constant noise, linear barrier",0.02,moved barriers,0.02361
+119,"periodic force, constant noise, linear barrier",0.02,textbook bridge,0.02481
+119,"periodic force, constant noise, linear barrier",0.02,first-passage,0.00166
