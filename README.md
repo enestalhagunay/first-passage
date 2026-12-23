@@ -20,7 +20,7 @@ The package uses them to add the missing crossings back.
 ## Install
 
 ```
-pip install git+https://github.com/enestalhagunay/first-passage
+pip install first-passage
 ```
 
 Needs Python 3.10 or later and NumPy, nothing else.

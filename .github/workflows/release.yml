@@ -1,6 +1,5 @@
-# Publishes to PyPI when a GitHub release is published. Before the first release, add this
-# repository as a trusted publisher at https://pypi.org/manage/account/publishing/
-# (workflow release.yml, environment pypi). No password or token is needed.
+# Publishes to PyPI when a GitHub release is published. It uses trusted
+# publishing (environment pypi), so no password or token is stored here.
 name: Release
 
 on:

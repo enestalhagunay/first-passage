@@ -73,7 +73,7 @@ def simulate():
     with ProcessPoolExecutor() as pool:
         rows = list(pool.map(measure, *zip(*product(PROBLEMS, STEPS), strict=True)))
     with RESULTS.open("w", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(file, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         for row in rows:
             writer.writerow({k: f"{v:.6g}" if isinstance(v, float) else v for k, v in row.items()})
